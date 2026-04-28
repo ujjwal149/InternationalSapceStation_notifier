@@ -1,4 +1,4 @@
-from fastapi import FastAPI 
+from fastapi import APIRouter
 from app.services.iss_service import is_iss_overhead
 from app.services.time_service import is_night
 
